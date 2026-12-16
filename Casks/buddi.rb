@@ -1,6 +1,6 @@
 cask "buddi" do
-  version "0.2.59"
-  sha256 "d1209303e5d1cfb80889968d66f664e7e12f7cd971eb7f509f4dfa439629ec41"
+  version "0.2.60"
+  sha256 "aa1d4b67a818509a5ccf635e4dab7894f7331b0e763b31b199d77a7b06bce93b"
 
   url "https://github.com/vietairs/buddi-releases/releases/download/v#{version}/buddi-#{version}.dmg"
   name "Buddi"
