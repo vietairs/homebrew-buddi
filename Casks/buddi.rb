@@ -4,7 +4,7 @@ cask "buddi" do
 
   url "https://github.com/vietairs/buddi-releases/releases/download/v#{version}/buddi-#{version}.dmg"
   name "Buddi"
-  desc "Claude Code companion for the macOS notch"
+  desc "Companion for coding agents in the notch"
   homepage "https://vietairs.github.io/buddi-releases/"
 
   livecheck do
@@ -13,20 +13,15 @@ cask "buddi" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "buddi.app"
 
-  caveats <<~EOS
-    Buddi is not notarized. After installation, run:
-      sudo xattr -dr com.apple.quarantine \#{appdir}/buddi.app
-    Then reopen the app.
-  EOS
-
-  uninstall quit: "com.talkvalue.buddi"
+  uninstall quit: "com.hvnguyen.buddi"
 
   zap trash: [
-    "~/Library/Preferences/com.talkvalue.buddi.plist",
-    "~/Library/Application Support/Buddi",
+    "~/Library/Application Support/buddi",
+    "~/Library/Caches/com.hvnguyen.buddi",
+    "~/Library/Preferences/com.hvnguyen.buddi.plist",
   ]
 end
